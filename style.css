@@ -1,0 +1,34 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    padding: 16px;
+    gap: 16px;
+}
+
+.container div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+    height: 100px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.575);
+    font-size: 48px;
+
+}
+
+.ruim{
+    background-color: brown;
+}
+
+.mediano{
+    background-color: yellow;
+}
+
+.bom{
+    background-color: green;
+}
